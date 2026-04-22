@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخبزة وحلويات الخليل</title>
+    <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Amiri&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark: #121212;
+            --white: #ffffff;
+            /* التدرجات اللونية للأزرار */
+            --whatsapp-grad: linear-gradient(135deg, #53a06f 0%, #1b1f1e 100%);
+            --facebook-grad: linear-gradient(135deg, #69a4f1 0%, #1e2731 100%); /* تدرج فيسبوك */
+            --mail-grad: linear-gradient(135deg, #f85d2e 0%, #6e2828 100%);
+             --map-grad: linear-gradient(135deg, #e8eaee 0%, #131d16 100%);
+            --gold-grad: linear-gradient(45deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+        }
+
+        body, html {
+            margin: 0; padding: 0; height: 100%;
+            font-family: 'Amiri', serif;
+            background-color: var(--dark);
+            overflow: hidden;
+        }
+
+        .hero-background {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover; background-position: center;
+            animation: zoomEffect 20s infinite alternate;
+            z-index: -1;
+        }
+
+        @keyframes zoomEffect {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+
+        .container {
+            display: flex; flex-direction: column; align-items: center;
+            justify-content: center; height: 100vh; text-align: center; color: var(--white);
+            padding: 20px;
+        }
+
+        h1 {
+            font-family: 'Reem Kufi', sans-serif;
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            margin-bottom: 10px;
+            color: var(--gold);
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.5);
+            letter-spacing: 2px;
+        }
+
+        .motto {
+            font-family: 'Amiri', serif;
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
+            font-style: italic;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .button-grid {
+            display: grid; grid-template-columns: repeat(2, 1fr);
+            gap: 20px; max-width: 400px; width: 100%;
+        }
+
+        .btn {
+            padding: 20px; border-radius: 15px; font-size: 28px;
+            color: white; transition: all 0.4s ease;
+            cursor: pointer; display: flex; align-items: center;
+            justify-content: center; text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3); border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+            filter: brightness(1.1);
+        }
+
+        .btn-whatsapp { background: var(--whatsapp-grad); }
+        .btn-facebook { background: var(--facebook-grad); } /* زر الفيسبوك */
+        .btn-mail { background: var(--mail-grad); }
+        .btn-map { background: var(--map-grad); }
+
+        .btn-location {
+            grid-column: span 2; background: var(--gold-grad);
+            color: #000; font-size: 1.2rem; font-weight: bold;
+            font-family: 'Reem Kufi', sans-serif;
+        }
+
+        .footer {
+            position: absolute; bottom: 20px; font-size: 0.9rem;
+            letter-spacing: 1px; text-transform: uppercase; opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-background"></div>
+
+    <div class="container">
+        <h1>مخبزة وحلويات الخليل</h1>
+        <p class="motto">جودة الأصالة.. في كل لقمة حكاية</p>
+
+        <div class="button-grid">
+            <a href="https://wa.me/212713267150?text=سلام%20بغيت%20نطلب%20من%20عندكم" class="btn btn-whatsapp" title="واتساب" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="https://facebook.com/Al_Khalil_Makhbaza" class="btn btn-facebook" title="فيسبوك" target="_blank">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="mailto:alkhalil.bakery1@gmail.com" class="btn btn-mail" title="البريد الإلكتروني">
+                <i class="fa-regular fa-envelope"></i>
+            </a>
+
+           <a href="https://maps.app.goo.gl/fPq7NjfUDw2UnDgYA" class="btn btn-map" title="موقعنا" target="_blank">
+                <i class="fa-solid fa-location-dot"></i>
+            </a>
+            
+            
+        </div>
+
+        <div class="footer">
+            &copy; 2020 Al Khalil Bakery | Luxury & Quality
+        </div>
+    </div>
+
+</body>
+</html>
